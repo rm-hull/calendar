@@ -203,8 +203,8 @@ importers:
         specifier: ^5.7.0
         version: 5.7.0(react@19.3.1)
       react-responsive-masonry:
-        specifier: ^2.9.0
-        version: 2.9.0(react@19.3.1)
+        specifier: ^2.9.1
+        version: 2.9.1(react@19.3.1)
       react-time-ago:
         specifier: ^7.4.4
         version: 7.4.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -3249,8 +3249,8 @@ packages:
   react-is@17.0.2:
     resolution: {integrity: sha512-w2GsyukL62IJnlaff/nRegPQR94C/XXamvMWmSHRJ4y7Ts/4ocGRmTHvOs8PSE6pB3dWOrD/nueuU5sduBsQ4w==}
 
-  react-responsive-masonry@2.9.0:
-    resolution: {integrity: sha512-Gf/YDIkb8+QhIUnofrGihZtU+gyjV+yiDg4mOpjxTJLOQNACSvVZAgIWTaAPrGBO+oig3M9hTwarc+YBuFFCdQ==}
+  react-responsive-masonry@2.9.1:
+    resolution: {integrity: sha512-INlIDNCSuJr3jSGilX+I9CTgQj4a8n0Ck0WrqF0c+Bd1ZIib9gkddWocJoWe0cUwnjQhxlBC2p1xdzWzYOrM/g==}
     peerDependencies:
       react: '>=16.8.0'
 
@@ -7280,7 +7280,7 @@ snapshots:
 
   react-is@17.0.2: {}
 
-  react-responsive-masonry@2.9.0(react@19.3.1):
+  react-responsive-masonry@2.9.1(react@19.3.1):
     dependencies:
       prop-types: 15.8.1
       react: 19.3.1
